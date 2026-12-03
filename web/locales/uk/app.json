@@ -1,5 +1,6 @@
 {
-  "Scheduled task triggered": "Заплановане завдання запущено",
+  "Scheduled task": "Заплановане завдання",
+  "{{task}} triggered": "{{task}} запущено",
   "Your account changed. Reload settings before applying learning text.": "Your account changed. Reload settings before applying learning text.",
   "Customize the visual theme, learning text, and code blocks. Apply changes using the bar below.": "Customize the visual theme, learning text, and code blocks. Apply changes using the bar below.",
   "Learning text": "Learning text",
